@@ -285,7 +285,6 @@ A curated list of resources on Email tools, server, framework, technology...
 ## Security
 
 ### Security Check
-
 - [Trustymail](https://github.com/cisagov/trustymail) -  Scan domains and return data based on trustworthy email best practices
 - [mailsec-check](https://github.com/foxcpp/mailsec-check) -  Another utility to analyze state of deployment of security-related email protocols.
 - [E-Mail Header Analyzer](https://github.com/cyberdefenders/email-header-analyzer) - E-Mail Header Analyzer
@@ -296,7 +295,7 @@ A curated list of resources on Email tools, server, framework, technology...
 - [inboxproof-cli](https://github.com/jtc268/inboxproof-cli) -  CLI that audits a domain's email deliverability (MX, SPF, DKIM, DMARC, PTR, SMTP STARTTLS) and prints a 0-100 spam-risk score
 - [smtp-dane-verify](https://github.com/sys4/smtp-dane-verify) - SMTP DANE verify is a service that let’s you monitor and detect typical DANE related problems for DANE-enabled inbound SMTP services. `AGPL v-3`, `Python`
 - [Postmaster of Puppets](https://github.com/randyesperben/postmaster-of-puppets) - Checks a domain's MX, SPF, DKIM and DMARC records over DNS-over-HTTPS and says whether anyone can send email as it, with the records that fix it. Runs in the browser or Node. - `MIT`, `TypeScript`
-
+- [trackify-check](https://github.com/trackify-email/trackify-check) - CLI and GitHub Action that checks a domain's SPF, DKIM, DMARC, MX and DNS blocklists, prints a 0-100 score with the fix for each problem, and decodes SMTP bounce messages. - `MIT`, `JavaScript`
 
 ### DMARC
 
